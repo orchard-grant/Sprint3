@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_ef78fb07782839a5c1aa4fd30d327c8a {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_ef78fb07782839a5c1aa4fd30d327c8a" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_ef78fb07782839a5c1aa4fd30d327c8a = L.map(
+                "map_ef78fb07782839a5c1aa4fd30d327c8a",
+                {
+                    center: [43.75, -110.91],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_2084f36f63747747c763531a146eac53 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_2084f36f63747747c763531a146eac53.addTo(map_ef78fb07782839a5c1aa4fd30d327c8a);
+        
+    
+
+        function geo_json_11a6d3eba188b7fdb5da3937bd57b4d2_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_11a6d3eba188b7fdb5da3937bd57b4d2 = L.geoJson(null, {
+                onEachFeature: geo_json_11a6d3eba188b7fdb5da3937bd57b4d2_onEachFeature,
+            
+            ...{
+}
+        });
+
+        function geo_json_11a6d3eba188b7fdb5da3937bd57b4d2_add (data) {
+            geo_json_11a6d3eba188b7fdb5da3937bd57b4d2
+                .addData(data);
+        }
+            geo_json_11a6d3eba188b7fdb5da3937bd57b4d2_add({"coordinates": [[-111.0387, 43.7553], [-111.0211, 43.7569]], "type": "LineString"});
+        geo_json_11a6d3eba188b7fdb5da3937bd57b4d2.setStyle(function(feature) {return feature.properties.style;});
+
+        
+    
+            geo_json_11a6d3eba188b7fdb5da3937bd57b4d2.bindTooltip(
+                `<div>
+                     Teton Canyon Trail (Moderate) - 4.5 miles
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_11a6d3eba188b7fdb5da3937bd57b4d2.addTo(map_ef78fb07782839a5c1aa4fd30d327c8a);
+        
+    
+
+        function geo_json_011cb959ffb3bef0bcbf796eef57ed7a_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_011cb959ffb3bef0bcbf796eef57ed7a = L.geoJson(null, {
+                onEachFeature: geo_json_011cb959ffb3bef0bcbf796eef57ed7a_onEachFeature,
+            
+            ...{
+}
+        });
+
+        function geo_json_011cb959ffb3bef0bcbf796eef57ed7a_add (data) {
+            geo_json_011cb959ffb3bef0bcbf796eef57ed7a
+                .addData(data);
+        }
+            geo_json_011cb959ffb3bef0bcbf796eef57ed7a_add({"coordinates": [], "type": "MultiLineString"});
+        geo_json_011cb959ffb3bef0bcbf796eef57ed7a.setStyle(function(feature) {return feature.properties.style;});
+
+        
+    
+            geo_json_011cb959ffb3bef0bcbf796eef57ed7a.bindTooltip(
+                `<div>
+                     Rexburg Nature Park Loop (Easy) - 1.2 miles
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_011cb959ffb3bef0bcbf796eef57ed7a.addTo(map_ef78fb07782839a5c1aa4fd30d327c8a);
+        
+    
+
+        function geo_json_7ca82793626bb380e30085dcbf250e78_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_7ca82793626bb380e30085dcbf250e78 = L.geoJson(null, {
+                onEachFeature: geo_json_7ca82793626bb380e30085dcbf250e78_onEachFeature,
+            
+            ...{
+}
+        });
+
+        function geo_json_7ca82793626bb380e30085dcbf250e78_add (data) {
+            geo_json_7ca82793626bb380e30085dcbf250e78
+                .addData(data);
+        }
+            geo_json_7ca82793626bb380e30085dcbf250e78_add({"coordinates": [[-110.915393, 43.75573], [-110.914868, 43.755393], [-110.913353, 43.753721], [-110.912277, 43.75284], [-110.910963, 43.751985], [-110.909887, 43.751249], [-110.90974, 43.751026], [-110.909745, 43.750598], [-110.909968, 43.749709], [-110.909715, 43.749532], [-110.909023, 43.749358], [-110.908935, 43.749228], [-110.909203, 43.748753], [-110.909074, 43.748527], [-110.908753, 43.748256], [-110.908525, 43.747965], [-110.908208, 43.747021], [-110.905526, 43.743501], [-110.904898, 43.742605], [-110.902935, 43.737588], [-110.902465, 43.735278], [-110.902473, 43.73385], [-110.902614, 43.732791], [-110.902509, 43.731634], [-110.902299, 43.730988], [-110.901721, 43.73012], [-110.901571, 43.729776], [-110.90152, 43.729251], [-110.901626, 43.728453], [-110.901648, 43.727898], [-110.901804, 43.727393], [-110.901919, 43.72577], [-110.90167, 43.724945], [-110.901358, 43.724359], [-110.900777, 43.723795], [-110.899798, 43.72299], [-110.898088, 43.722093], [-110.896931, 43.721051], [-110.895943, 43.719835], [-110.890399, 43.714896], [-110.887391, 43.712966], [-110.885189, 43.712072], [-110.883795, 43.711019], [-110.882758, 43.709346], [-110.881093, 43.708639], [-110.880737, 43.708169], [-110.880511, 43.707905], [-110.879266, 43.706963], [-110.879113, 43.706536], [-110.879244, 43.706281], [-110.879735, 43.706085], [-110.880047, 43.705932], [-110.88016, 43.705642], [-110.879771, 43.704353], [-110.879577, 43.704057], [-110.878826, 43.70373], [-110.878307, 43.703785], [-110.877404, 43.704071], [-110.87689, 43.70419], [-110.876118, 43.704216], [-110.875034, 43.703785], [-110.874648, 43.703695], [-110.873965, 43.703775], [-110.872061, 43.703851], [-110.870291, 43.703755], [-110.869194, 43.7036], [-110.86843, 43.70386], [-110.868182, 43.703847], [-110.867879, 43.70377], [-110.867099, 43.703379], [-110.866809, 43.703278], [-110.866602, 43.703274], [-110.866237, 43.70335], [-110.866152, 43.703506], [-110.866103, 43.70368], [-110.866081, 43.704172], [-110.865978, 43.704487], [-110.865908, 43.704569], [-110.865669, 43.704624], [-110.863372, 43.703544], [-110.860948, 43.700887], [-110.859876, 43.697401], [-110.858473, 43.698194], [-110.857631, 43.698378], [-110.856916, 43.699245], [-110.855385, 43.699282], [-110.85439, 43.69991], [-110.851583, 43.699485], [-110.850813, 43.699129], [-110.850692, 43.698712], [-110.850616, 43.698317], [-110.851557, 43.69711], [-110.851799, 43.696255], [-110.852018, 43.695977]], "type": "LineString"});
+        geo_json_7ca82793626bb380e30085dcbf250e78.setStyle(function(feature) {return feature.properties.style;});
+
+        
+    
+            geo_json_7ca82793626bb380e30085dcbf250e78.bindTooltip(
+                `<div>
+                     Alaska Basin (Hard) - 4.5 miles
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_7ca82793626bb380e30085dcbf250e78.addTo(map_ef78fb07782839a5c1aa4fd30d327c8a);
+        
+</script>
+</html>
