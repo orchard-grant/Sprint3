@@ -1,6 +1,7 @@
 import folium
 import geopandas as gpd
 from folium.plugins import LocateControl
+from folium import Element
 
 trails = gpd.read_file("data/export.geojson")
 
@@ -20,6 +21,11 @@ for _, row in trails.iterrows():
         tooltip=tooltip_text,
         style_function=lambda x: {"color": "blue", "weight": 3},
     ).add_to(m)
+
+title_html = '''
+     <h3 align="center" style="font-size:20px"><b>Teton Canyon Trail Map</b></h3>
+     '''
+m.get_root().html.add_child(Element(title_html))
 
 LocateControl(auto_start=False).add_to(m)
 
